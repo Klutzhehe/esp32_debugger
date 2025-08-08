@@ -1,0 +1,50 @@
+This guide will walk you through sharing your `esp32_debugger` project on your own GitHub account.
+
+**Step 1: Create a New Repository on GitHub**
+
+1.  Go to [github.com](https://github.com) and log in.
+2.  Click the **+** icon in the top-right corner and select **New repository**.
+3.  Give your repository a name (e.g., `esp32_debugger`).
+4.  You can add a short description.
+5.  Make sure the repository is set to **Public** or **Private**, as you prefer.
+6.  **Do not** initialize the repository with a `README`, `.gitignore`, or `license` file, because the `flutter create` command already made these for you.
+7.  Click **Create repository**.
+
+**Step 2: Initialize Git in Your Project**
+
+Now, you will initialize a Git repository in your existing project folder and connect it to the repository you just created on GitHub.
+
+First, initialize the repository:
+```bash
+git init -b main
+```
+
+**Step 3: Add and Commit Your Files**
+
+Next, add all the existing files to the Git repository and create the first commit.
+
+Before you can commit, you may need to tell Git who you are. If you haven't configured this before, run these commands:
+```bash
+git config --global user.name "Your Name"
+git config --global user.email "you@example.com"
+```
+
+Now, you can add and commit your files:
+```bash
+git add .
+git commit -m "Initial commit"
+```
+
+**Step 4: Connect to GitHub and Push**
+
+Finally, you'll need to link your local repository to the one on GitHub and push your code.
+
+1.  On your repository's page on GitHub, copy the **HTTPS** URL. It will look something like this: `https://github.com/your-username/esp32_debugger.git`
+2.  Run the following commands in your terminal, replacing the URL with your own:
+
+```bash
+git remote add origin https://github.com/your-username/esp32_debugger.git
+git push -u origin main
+```
+
+Your code will now be on GitHub!
